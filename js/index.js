@@ -59,5 +59,5 @@ function goToDetail(movieId) {
 
   detail.html?id=
   */
-  window.location.href = `detail.html?id=${movieId}`;
+  window.location.href = `html/detail.html?id=${movieId}`;
 }
